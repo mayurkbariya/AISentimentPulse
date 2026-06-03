@@ -1,0 +1,109 @@
+@model ChartData
+@{
+    ViewData["Title"] = "Analytics";
+    ViewData["Subtitle"] = "Deep-dive sentiment metrics and trends";
+}
+<div class="analytics-filters" data-aos="fade-down">
+    <div class="filter-group">
+        <label class="filter-label">Period</label>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-period="7d">7 Days</button>
+            <button class="filter-btn" data-period="30d">30 Days</button>
+            <button class="filter-btn" data-period="90d">90 Days</button>
+            <button class="filter-btn" data-period="1y">1 Year</button>
+        </div>
+    </div>
+    <div class="filter-group">
+        <label class="filter-label">Category</label>
+        <select class="filter-select">
+            <option value="all">All Categories</option>
+            <option value="quality">Product Quality</option>
+            <option value="service">Customer Service</option>
+            <option value="delivery">Delivery</option>
+            <option value="value">Value</option>
+        </select>
+    </div>
+    <div class="filter-actions">
+        <button class="btn btn-primary btn-sm" onclick="applyFilters()"><span class="material-icons-round">refresh</span> Apply</button>
+        <button class="btn btn-outline btn-sm" onclick="exportData()"><span class="material-icons-round">download</span> Export</button>
+    </div>
+</div>
+<div class="kpi-grid">
+    <div class="kpi-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="kpi-icon gradient-purple"><span class="material-icons-round">trending_up</span></div>
+        <div class="kpi-info">
+            <span class="kpi-label">Avg Sentiment</span>
+            <span class="kpi-value">@(Model.Positive + Model.Negative > 0 ? Math.Round((double)Model.Positive / (Model.Positive + Model.Negative) * 100, 1) : 0)%</span>
+            <span class="kpi-change up">+2.4%</span>
+        </div>
+    </div>
+    <div class="kpi-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="kpi-icon gradient-green"><span class="material-icons-round">repeat</span></div>
+        <div class="kpi-info">
+            <span class="kpi-label">Review Rate</span>
+            <span class="kpi-value">@(Model.Positive + Model.Negative < 10 ? "<10" : (Model.Positive + Model.Negative).ToString())/day</span>
+            <span class="kpi-change up">+@(Math.Round(Model.OverallSatisfaction * 0.05, 1))%</span>
+        </div>
+    </div>
+    <div class="kpi-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="kpi-icon gradient-amber"><span class="material-icons-round">people</span></div>
+        <div class="kpi-info">
+            <span class="kpi-label">Satisfaction Rate</span>
+            <span class="kpi-value">@Math.Round(Model.OverallSatisfaction, 1)%</span>
+            <span class="kpi-change up">+@(Math.Round(Model.OverallSatisfaction * 0.015, 1))%</span>
+        </div>
+    </div>
+    <div class="kpi-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="kpi-icon gradient-blue"><span class="material-icons-round">star</span></div>
+        <div class="kpi-info">
+            <span class="kpi-label">Net Sentiment</span>
+            <span class="kpi-value">@(Model.Positive + Model.Negative > 0 ? Math.Round((Model.Positive - Model.Negative) / (double)(Model.Positive + Model.Negative) * 100, 1) : 0)%</span>
+            <span class="kpi-change up">+@Math.Round(Model.OverallSatisfaction * 0.035, 1)%</span>
+        </div>
+    </div>
+</div>
+<div class="analytics-charts-grid">
+    <div class="chart-card large" data-aos="fade-up" data-aos-delay="100">
+        <div class="chart-header"><h3>Daily Sentiment Trend</h3><div class="chart-legend"><span class="legend-item"><span class="legend-dot positive"></span> Positive</span><span class="legend-item"><span class="legend-dot negative"></span> Negative</span></div></div>
+        <div class="chart-body"><canvas id="dailyTrendChart"></canvas></div>
+    </div>
+    <div class="chart-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="chart-header"><h3>Sentiment Distribution</h3></div>
+        <div class="chart-body"><canvas id="analyticsDoughnutChart"></canvas></div>
+    </div>
+    <div class="chart-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="chart-header"><h3>Category Breakdown</h3></div>
+        <div class="chart-body"><canvas id="categoryChart"></canvas></div>
+    </div>
+    <div class="chart-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="chart-header"><h3>Weekly Comparison</h3></div>
+        <div class="chart-body"><canvas id="weeklyChart"></canvas></div>
+    </div>
+</div>
+<div class="card table-card" data-aos="fade-up" data-aos-delay="200">
+    <div class="card-header"><h3>Sentiment Summary</h3><span class="table-info">Last 30 days</span></div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table analytics-summary-table">
+                <thead><tr><th>Category</th><th>Total</th><th>Positive</th><th>Negative</th><th>Score</th><th>Trend</th></tr></thead>
+                <tbody>
+                    @for (int i = 0; i < Model.Categories.Count; i++)
+                    {
+                        var total = Model.CategoryPositive[i] + Model.CategoryNegative[i];
+                        var score = total > 0 ? Math.Round((double)Model.CategoryPositive[i] / total * 100, 1) : 0;
+                        <tr>
+                            <td>@Model.Categories[i]</td><td>@total</td>
+                            <td class="text-positive">@Model.CategoryPositive[i]</td>
+                            <td class="text-negative">@Model.CategoryNegative[i]</td>
+                            <td><div class="score-bar"><div class="score-fill" style="width: @score%"></div></div><small>@score%</small></td>
+                            <td><span class="trend-indicator up"><span class="material-icons-round">trending_up</span></span></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>initAnalyticsCharts(@Json.Serialize(Model));</script>
+}

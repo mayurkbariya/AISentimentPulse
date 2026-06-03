@@ -1,0 +1,11 @@
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\obj\Debug\net10.0\Sentiment.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\obj\Debug\net10.0\Sentiment.Domain.AssemblyInfoInputs.cache
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\obj\Debug\net10.0\Sentiment.Domain.AssemblyInfo.cs
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\obj\Debug\net10.0\Sentiment.Domain.csproj.CoreCompileInputs.cache
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\bin\Debug\net10.0\Sentiment.Domain.deps.json
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\bin\Debug\net10.0\Sentiment.Domain.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\bin\Debug\net10.0\Sentiment.Domain.pdb
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\obj\Debug\net10.0\Sentiment.Domain.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\obj\Debug\net10.0\refint\Sentiment.Domain.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\obj\Debug\net10.0\Sentiment.Domain.pdb
+F:\SentimentProject\SentimentSolution\Sentiment.Domain\obj\Debug\net10.0\ref\Sentiment.Domain.dll

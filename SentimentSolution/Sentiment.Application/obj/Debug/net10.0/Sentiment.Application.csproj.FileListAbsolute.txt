@@ -1,0 +1,15 @@
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\Sentiment.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\Sentiment.Application.AssemblyInfoInputs.cache
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\Sentiment.Application.AssemblyInfo.cs
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\Sentiment.Application.csproj.CoreCompileInputs.cache
+F:\SentimentProject\SentimentSolution\Sentiment.Application\bin\Debug\net10.0\Sentiment.Application.deps.json
+F:\SentimentProject\SentimentSolution\Sentiment.Application\bin\Debug\net10.0\Sentiment.Application.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Application\bin\Debug\net10.0\Sentiment.Application.pdb
+F:\SentimentProject\SentimentSolution\Sentiment.Application\bin\Debug\net10.0\Sentiment.Domain.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Application\bin\Debug\net10.0\Sentiment.Domain.pdb
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\Sentiment.Application.csproj.AssemblyReference.cache
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\Sentimen.ADD8F492.Up2Date
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\Sentiment.Application.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\refint\Sentiment.Application.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\Sentiment.Application.pdb
+F:\SentimentProject\SentimentSolution\Sentiment.Application\obj\Debug\net10.0\ref\Sentiment.Application.dll

@@ -1,0 +1,47 @@
+@{
+    var controller = ViewContext.RouteData.Values["controller"]?.ToString() ?? "Home";
+    bool IsActive(string ctrl) => string.Equals(controller, ctrl, StringComparison.OrdinalIgnoreCase);
+}
+<nav class="sidebar" id="mainSidebar">
+    <div class="sidebar-brand">
+        <div class="brand-icon"><span class="material-icons-round">insights</span></div>
+        <div class="brand-text">
+            <span class="brand-name">SentimentPulse</span>
+            <span class="brand-version">Enterprise v2.0</span>
+        </div>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-nav">
+        <a href="@Url.Action("Index", "Home")" class="nav-item @(IsActive("Home") ? "active" : "")" aria-current="@(IsActive("Home") ? "page" : null)">
+            <span class="material-icons-round nav-icon" aria-hidden="true">dashboard</span>
+            <span class="nav-label">Dashboard</span>
+        </a>
+        <a href="@Url.Action("Index", "Feedback")" class="nav-item @(IsActive("Feedback") ? "active" : "")" aria-current="@(IsActive("Feedback") ? "page" : null)">
+            <span class="material-icons-round nav-icon" aria-hidden="true">psychology</span>
+            <span class="nav-label">Analyze</span>
+        </a>
+        <a href="@Url.Action("Index", "Batch")" class="nav-item @(IsActive("Batch") ? "active" : "")" aria-current="@(IsActive("Batch") ? "page" : null)">
+            <span class="material-icons-round nav-icon" aria-hidden="true">batch_prediction</span>
+            <span class="nav-label">Batch Analysis</span>
+        </a>
+        <a href="@Url.Action("Index", "Analytics")" class="nav-item @(IsActive("Analytics") ? "active" : "")" aria-current="@(IsActive("Analytics") ? "page" : null)">
+            <span class="material-icons-round nav-icon" aria-hidden="true">bar_chart</span>
+            <span class="nav-label">Analytics</span>
+        </a>
+        <a href="@Url.Action("Index", "Insights")" class="nav-item @(IsActive("Insights") ? "active" : "")" aria-current="@(IsActive("Insights") ? "page" : null)">
+            <span class="material-icons-round nav-icon" aria-hidden="true">lightbulb</span>
+            <span class="nav-label">Insights</span>
+        </a>
+    </div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-footer">
+        <div class="sidebar-status">
+            <div class="status-indicator online"></div>
+            <span class="status-text">System Online</span>
+        </div>
+        <div class="sidebar-ml-status">
+            <span class="material-icons-round">model_training</span>
+            <span>ML: Active</span>
+        </div>
+    </div>
+</nav>

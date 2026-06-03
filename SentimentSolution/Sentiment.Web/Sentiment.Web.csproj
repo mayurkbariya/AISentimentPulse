@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Sentiment.Web</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sentiment.Application\Sentiment.Application.csproj" />
+    <ProjectReference Include="..\Sentiment.Infrastructure\Sentiment.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

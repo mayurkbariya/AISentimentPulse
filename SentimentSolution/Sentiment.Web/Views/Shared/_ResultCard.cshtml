@@ -1,0 +1,43 @@
+@model AnalysisResult
+@{
+    var color = Model.SentimentColor == "success" ? "success" : "danger";
+    var icon = Model.Sentiment == "Positive" ? "thumb_up" : "thumb_down";
+}
+<div class="result-card-inner result-@(color == "success" ? "positive" : "negative")">
+    <div class="result-header">
+        <div class="result-sentiment-badge @color">
+            <span class="material-icons-round">@icon</span>
+            <span>@Model.Sentiment</span>
+        </div>
+        <div class="result-confidence">
+            <div class="confidence-ring">
+                <svg viewBox="0 0 36 36">
+                    <path class="ring-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    <path class="ring-fill @color" stroke-dasharray="@Model.Confidence, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    <text x="18" y="20.5" class="ring-text">@Model.Confidence%</text>
+                </svg>
+            </div>
+            <span class="confidence-label">Confidence</span>
+        </div>
+    </div>
+    <div class="result-details">
+        <div class="detail-item">
+            <span class="detail-label">Risk Level</span>
+            <span class="detail-value risk-@Model.RiskLevel.ToLower().Replace(' ', '-')">
+                <span class="material-icons-round">@(Model.RiskLevel == "Low" || Model.RiskLevel == "Very Low" ? "shield" : Model.RiskLevel == "Critical" ? "gpp_maybe" : "warning")</span>
+                @Model.RiskLevel
+            </span>
+        </div>
+        <div class="detail-item">
+            <span class="detail-label">Recommendation</span>
+            <span class="detail-value recommendation-text">
+                <span class="material-icons-round">lightbulb</span>
+                @Model.Recommendation
+            </span>
+        </div>
+    </div>
+    <div class="result-actions">
+        <button class="btn btn-outline btn-sm" onclick="shareResult()"><span class="material-icons-round">share</span> Share</button>
+        <button class="btn btn-outline btn-sm" onclick="exportResult()"><span class="material-icons-round">download</span> Export</button>
+    </div>
+</div>

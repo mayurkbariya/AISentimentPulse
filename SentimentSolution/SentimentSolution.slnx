@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Sentiment.Domain/Sentiment.Domain.csproj" />
+  <Project Path="Sentiment.Application/Sentiment.Application.csproj" />
+  <Project Path="Sentiment.Infrastructure/Sentiment.Infrastructure.csproj" />
+  <Project Path="Sentiment.Web/Sentiment.Web.csproj" />
+  <Project Path="Sentiment.Tests/Sentiment.Tests.csproj" />
+</Solution>

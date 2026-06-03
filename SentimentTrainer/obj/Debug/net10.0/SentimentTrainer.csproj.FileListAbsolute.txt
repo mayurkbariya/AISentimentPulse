@@ -1,0 +1,148 @@
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.AssemblyInfoInputs.cache
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.AssemblyInfo.cs
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.csproj.CoreCompileInputs.cache
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.exe
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.deps.json
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.runtimeconfig.json
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.pdb
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.Core.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.Data.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.KMeansClustering.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.PCA.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.StandardTrainers.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.Transforms.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.CpuMath.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.DataView.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\System.CodeDom.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\System.Numerics.Tensors.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\linux-arm\native\libLdaNative.so
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\linux-arm64\native\libLdaNative.so
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\linux-x64\native\libLdaNative.so
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\osx-arm64\native\libLdaNative.dylib
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\osx-x64\native\libLdaNative.dylib
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win-arm64\native\LdaNative.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win-x64\native\LdaNative.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win-x86\native\LdaNative.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.csproj.AssemblyReference.cache
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\Sentimen.17F30B0B.Up2Date
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\refint\SentimentTrainer.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.pdb
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.genruntimeconfig.cache
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\obj\Debug\net10.0\ref\SentimentTrainer.dll
+D:\Harshadbhai Wagh\12-03-2026\ML.Net - Feedback Sentiment Analyzer\FeedBackConsoleApp\SentimentProject\SentimentTrainer\bin\Debug\net10.0\sentiment_data.csv
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\sentiment_data.csv
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.exe
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.deps.json
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.runtimeconfig.json
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.pdb
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.Core.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.Data.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.KMeansClustering.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.PCA.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.StandardTrainers.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.Transforms.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.CpuMath.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.DataView.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Newtonsoft.Json.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\System.CodeDom.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\System.Numerics.Tensors.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\linux-arm\native\libLdaNative.so
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\linux-arm64\native\libLdaNative.so
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\linux-x64\native\libLdaNative.so
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\osx-arm64\native\libLdaNative.dylib
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\osx-x64\native\libLdaNative.dylib
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win-arm64\native\LdaNative.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win-x64\native\LdaNative.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win-x86\native\LdaNative.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.csproj.AssemblyReference.cache
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.AssemblyInfoInputs.cache
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.AssemblyInfo.cs
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.csproj.CoreCompileInputs.cache
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.sourcelink.json
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\Sentimen.17F30B0B.Up2Date
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\refint\SentimentTrainer.dll
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.pdb
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.genruntimeconfig.cache
+E:\Drive project\SentimentProject-20260422T053041Z-3-001\SentimentProject\SentimentTrainer\obj\Debug\net10.0\ref\SentimentTrainer.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\model.zip
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.exe
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.deps.json
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.runtimeconfig.json
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\SentimentTrainer.pdb
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.Core.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.Data.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.KMeansClustering.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.PCA.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.StandardTrainers.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.Transforms.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.CpuMath.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.ML.DataView.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Newtonsoft.Json.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\System.CodeDom.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\System.Numerics.Tensors.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\linux-arm\native\libLdaNative.so
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\linux-arm64\native\libLdaNative.so
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\linux-x64\native\libLdaNative.so
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\osx-arm64\native\libLdaNative.dylib
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\osx-x64\native\libLdaNative.dylib
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win-arm64\native\LdaNative.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win-x64\native\LdaNative.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win-x86\native\LdaNative.dll
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.csproj.AssemblyReference.cache
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.GeneratedMSBuildEditorConfig.editorconfig
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.AssemblyInfoInputs.cache
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.AssemblyInfo.cs
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.csproj.CoreCompileInputs.cache
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\Sentimen.17F30B0B.Up2Date
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.dll
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\refint\SentimentTrainer.dll
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.pdb
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\SentimentTrainer.genruntimeconfig.cache
+F:\SentimentProject\SentimentTrainer\obj\Debug\net10.0\ref\SentimentTrainer.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Binder.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Configuration.CommandLine.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Json.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.FileProviders.Physical.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.FileSystemGlobbing.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Hosting.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Hosting.Abstractions.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Logging.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Logging.Configuration.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Logging.Console.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Logging.Debug.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Logging.EventLog.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Logging.EventSource.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\System.Diagnostics.EventLog.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Sentiment.Application.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Sentiment.Domain.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Sentiment.Infrastructure.dll
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Sentiment.Domain.pdb
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Sentiment.Infrastructure.pdb
+F:\SentimentProject\SentimentTrainer\bin\Debug\net10.0\Sentiment.Application.pdb

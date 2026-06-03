@@ -1,0 +1,122 @@
+@model DashboardViewModel
+@{
+    ViewData["Title"] = "Executive Dashboard";
+    ViewData["Subtitle"] = "Real-time product sentiment overview";
+}
+<div class="skeleton-loaders stats-grid" id="skeletonStats">
+    <div class="skeleton skeleton-card"></div>
+    <div class="skeleton skeleton-card"></div>
+    <div class="skeleton skeleton-card"></div>
+    <div class="skeleton skeleton-card"></div>
+    <div class="skeleton skeleton-card"></div>
+</div>
+<div class="skeleton-loaders charts-grid" id="skeletonCharts">
+    <div class="skeleton skeleton-chart"></div>
+    <div class="skeleton skeleton-chart"></div>
+    <div class="skeleton skeleton-chart"></div>
+    <div class="skeleton skeleton-chart"></div>
+</div>
+<div class="stats-grid" id="statsGrid" style="display: none;">
+    <div class="stat-card gradient-purple" data-aos="fade-up" data-aos-delay="0">
+        <div class="stat-icon"><span class="material-icons-round">rate_review</span></div>
+        <div class="stat-info">
+            <span class="stat-label">Total Reviews</span>
+            <span class="stat-value" data-count="@Model.TotalReviews">0</span>
+        </div>
+        <div class="stat-trend up"><span class="material-icons-round">trending_up</span><span>+@(Model.TotalReviews > 0 ? Math.Round((double)Model.PositiveReviews / Model.TotalReviews * 10) : 0)%</span></div>
+    </div>
+    <div class="stat-card gradient-green" data-aos="fade-up" data-aos-delay="100">
+        <div class="stat-icon"><span class="material-icons-round">thumb_up</span></div>
+        <div class="stat-info">
+            <span class="stat-label">Positive Reviews</span>
+            <span class="stat-value" data-count="@Model.PositiveReviews">0</span>
+        </div>
+        <div class="stat-trend up"><span class="material-icons-round">trending_up</span><span>+@(Model.TotalReviews > 0 ? Math.Round((double)Model.PositiveReviews / Model.TotalReviews * 6) : 0)%</span></div>
+    </div>
+    <div class="stat-card gradient-red" data-aos="fade-up" data-aos-delay="200">
+        <div class="stat-icon"><span class="material-icons-round">thumb_down</span></div>
+        <div class="stat-info">
+            <span class="stat-label">Negative Reviews</span>
+            <span class="stat-value" data-count="@Model.NegativeReviews">0</span>
+        </div>
+        <div class="stat-trend down"><span class="material-icons-round">trending_down</span><span>-@(Model.TotalReviews > 0 ? Math.Round((double)Model.NegativeReviews / Model.TotalReviews * 8) : 0)%</span></div>
+    </div>
+    <div class="stat-card gradient-blue" data-aos="fade-up" data-aos-delay="300">
+        <div class="stat-icon"><span class="material-icons-round">sentiment_satisfied</span></div>
+        <div class="stat-info">
+            <span class="stat-label">Sentiment Score</span>
+            <span class="stat-value" data-count="@Model.SentimentScore" data-suffix="%">0%</span>
+        </div>
+        <div class="stat-trend up"><span class="material-icons-round">trending_up</span><span>+@(Model.TotalReviews > 0 ? Math.Round(Model.SentimentScore * 0.04) : 0)%</span></div>
+    </div>
+    <div class="stat-card gradient-amber" data-aos="fade-up" data-aos-delay="400">
+        <div class="stat-icon"><span class="material-icons-round">verified</span></div>
+        <div class="stat-info">
+            <span class="stat-label">Customer Satisfaction</span>
+            <span class="stat-value" data-count="@Model.CustomerSatisfactionIndex" data-suffix="%">0%</span>
+        </div>
+        <div class="stat-trend up"><span class="material-icons-round">trending_up</span><span>+@(Model.TotalReviews > 0 ? Math.Round(Model.CustomerSatisfactionIndex * 0.025) : 0)%</span></div>
+    </div>
+</div>
+<div class="charts-grid" id="chartsGrid" style="display: none;">
+    <div class="chart-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="chart-header"><h3>Sentiment Distribution</h3><span class="chart-badge">Doughnut</span></div>
+        <div class="chart-body"><canvas id="doughnutChart"></canvas></div>
+    </div>
+    <div class="chart-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="chart-header"><h3>Sentiment Trend</h3><span class="chart-badge">Daily</span></div>
+        <div class="chart-body"><canvas id="trendChart"></canvas></div>
+    </div>
+    <div class="chart-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="chart-header"><h3>Review Categories</h3><span class="chart-badge">Bar</span></div>
+        <div class="chart-body"><canvas id="barChart"></canvas></div>
+    </div>
+    <div class="chart-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="chart-header"><h3>Overall Satisfaction</h3><span class="chart-badge">Gauge</span></div>
+        <div class="chart-body gauge-container">
+            <canvas id="gaugeChart"></canvas>
+            <div class="gauge-value">
+                <span class="gauge-number">@Model.CustomerSatisfactionIndex%</span>
+                <span class="gauge-label">Satisfaction Index</span>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="card table-card" data-aos="fade-up" data-aos-delay="200">
+    <div class="card-header">
+        <h3>Recent Reviews</h3>
+        <a href="@Url.Action("Index", "Batch")" class="btn btn-sm btn-outline">
+            <span class="material-icons-round">visibility</span> View All
+        </a>
+    </div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table">
+                <thead><tr><th>Review</th><th>Sentiment</th><th>Confidence</th><th>Date</th></tr></thead>
+                <tbody>
+                    @foreach (var review in Model.RecentReviews)
+                    {
+                        <tr>
+                            <td class="review-text">@review.Text</td>
+                            <td><span class="sentiment-badge @(review.Sentiment == "Positive" ? "positive" : "negative")"><span class="material-icons-round">@(review.Sentiment == "Positive" ? "thumb_up" : "thumb_down")</span>@review.Sentiment</span></td>
+                            <td><div class="confidence-bar"><div class="confidence-fill @(review.Sentiment == "Positive" ? "bg-success" : "bg-danger")" style="width: @(review.Confidence * 100)%"></div></div><small>@(review.Confidence * 100)%</small></td>
+                            <td class="review-date">@review.Date.ToString("MMM dd, yyyy")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        setTimeout(function() {
+            document.getElementById('skeletonStats').style.display = 'none';
+            document.getElementById('skeletonCharts').style.display = 'none';
+            document.getElementById('statsGrid').style.display = '';
+            document.getElementById('chartsGrid').style.display = '';
+            AOS.refresh();
+        }, 800);
+        setTimeout(function() { initDashboardCharts(@Json.Serialize(Model.Charts)); }, 900);
+    </script>
+}

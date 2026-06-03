@@ -1,0 +1,74 @@
+@model FeedbackViewModel
+@{
+    ViewData["Title"] = "Analyze Feedback";
+    ViewData["Subtitle"] = "Real-time AI-powered sentiment analysis";
+}
+<div class="feedback-layout">
+    <div class="feedback-input-panel" data-aos="fade-right">
+        <div class="card input-card">
+            <div class="card-header">
+                <div class="card-header-icon"><span class="material-icons-round">edit_note</span></div>
+                <h3>Feedback Input</h3>
+            </div>
+            <div class="card-body">
+                <form id="feedbackForm" method="post" action="@Url.Action("Analyze", "Feedback")">
+                    <div class="input-group-wrapper">
+                        <label class="input-label">Customer Feedback</label>
+                        <textarea id="feedbackText" name="FeedbackText" class="form-control feedback-textarea"
+                                  placeholder="Paste customer feedback here...&#10;&#10;Example: I absolutely love this product! The quality is outstanding and delivery was incredibly fast."
+                                  rows="8">@Model.FeedbackText</textarea>
+                        <div class="input-actions">
+                            <span class="char-count"><span id="charCount">0</span> / 1000</span>
+                            <button type="button" class="btn btn-clear" onclick="clearInput()">
+                                <span class="material-icons-round">clear</span> Clear
+                            </button>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-analyze" id="analyzeBtn" onclick="startAnalysis(event)">
+                        <span class="material-icons-round">psychology</span>
+                        <span>Analyze Sentiment</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="feedback-result-panel" data-aos="fade-left">
+        <div class="ai-animation-container" id="aiAnimation" style="display: none;">
+            <div class="ai-animation-header">
+                <h3>AI Analysis Pipeline</h3>
+                <span class="material-icons-round pulse-icon">psychology</span>
+            </div>
+            <div class="ai-lottie-container" id="lottieAnimation"></div>
+            <div class="ai-timeline">
+                <div class="timeline-step" data-step="1"><div class="step-indicator"><span class="step-number">1</span><span class="material-icons-round step-icon">check_circle</span></div><div class="step-content"><span class="step-title">Loading Review</span><div class="step-progress"><div class="progress-bar"></div></div></div></div>
+                <div class="timeline-step" data-step="2"><div class="step-indicator"><span class="step-number">2</span><span class="material-icons-round step-icon">check_circle</span></div><div class="step-content"><span class="step-title">Text Processing</span><div class="step-progress"><div class="progress-bar"></div></div></div></div>
+                <div class="timeline-step" data-step="3"><div class="step-indicator"><span class="step-number">3</span><span class="material-icons-round step-icon">check_circle</span></div><div class="step-content"><span class="step-title">Feature Extraction</span><div class="step-progress"><div class="progress-bar"></div></div></div></div>
+                <div class="timeline-step" data-step="4"><div class="step-indicator"><span class="step-number">4</span><span class="material-icons-round step-icon">check_circle</span></div><div class="step-content"><span class="step-title">ML Prediction</span><div class="step-progress"><div class="progress-bar"></div></div></div></div>
+                <div class="timeline-step" data-step="5"><div class="step-indicator"><span class="step-number">5</span><span class="material-icons-round step-icon">check_circle</span></div><div class="step-content"><span class="step-title">Generating Insight</span><div class="step-progress"><div class="progress-bar"></div></div></div></div>
+                <div class="timeline-step" data-step="6"><div class="step-indicator"><span class="step-number">6</span><span class="material-icons-round step-icon">check_circle</span></div><div class="step-content"><span class="step-title">Completed</span><div class="step-progress"><div class="progress-bar"></div></div></div></div>
+            </div>
+            <div class="ai-status-text">Initializing analysis...</div>
+        </div>
+        <div class="result-card" id="resultCard" style="display: @(Model.Result != null ? "block" : "none")">
+            @if (Model.Result != null) { <partial name="_ResultCard" model="Model.Result" /> }
+        </div>
+        <div class="empty-state" id="emptyState" style="display: @(Model.Result != null ? "none" : "flex")">
+            <div class="empty-state-icon"><span class="material-icons-round">psychology</span></div>
+            <h3>Ready to Analyze</h3>
+            <p>Enter customer feedback on the left and click <strong>Analyze Sentiment</strong> to get real-time AI-powered sentiment analysis.</p>
+            <div class="empty-state-features">
+                <div class="feature-item"><span class="material-icons-round">sentiment_satisfied</span><span>Sentiment Detection</span></div>
+                <div class="feature-item"><span class="material-icons-round">speed</span><span>Confidence Scoring</span></div>
+                <div class="feature-item"><span class="material-icons-round">gpp_maybe</span><span>Risk Assessment</span></div>
+                <div class="feature-item"><span class="material-icons-round">lightbulb</span><span>Actionable Insights</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        document.getElementById('feedbackText')?.addEventListener('input', function() {
+            document.getElementById('charCount').textContent = this.value.length;
+        });
+    </script>
+}

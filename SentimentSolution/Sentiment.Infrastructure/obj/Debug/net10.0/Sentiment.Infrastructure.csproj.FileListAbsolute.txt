@@ -1,0 +1,17 @@
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\bin\Debug\net10.0\Sentiment.Infrastructure.deps.json
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\bin\Debug\net10.0\Sentiment.Infrastructure.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\bin\Debug\net10.0\Sentiment.Infrastructure.pdb
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\bin\Debug\net10.0\Sentiment.Application.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\bin\Debug\net10.0\Sentiment.Domain.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\bin\Debug\net10.0\Sentiment.Application.pdb
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\bin\Debug\net10.0\Sentiment.Domain.pdb
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\Sentiment.Infrastructure.csproj.AssemblyReference.cache
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\Sentiment.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\Sentiment.Infrastructure.AssemblyInfoInputs.cache
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\Sentiment.Infrastructure.AssemblyInfo.cs
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\Sentiment.Infrastructure.csproj.CoreCompileInputs.cache
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\Sentimen.2AF0DE09.Up2Date
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\Sentiment.Infrastructure.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\refint\Sentiment.Infrastructure.dll
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\Sentiment.Infrastructure.pdb
+F:\SentimentProject\SentimentSolution\Sentiment.Infrastructure\obj\Debug\net10.0\ref\Sentiment.Infrastructure.dll

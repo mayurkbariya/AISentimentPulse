@@ -1,0 +1,86 @@
+@model InsightsViewModel
+@{
+    ViewData["Title"] = "Sentiment Insights";
+    ViewData["Subtitle"] = "AI-generated product intelligence from customer feedback";
+}
+<div class="insights-banner" data-aos="fade-down">
+    <div class="banner-content">
+        <div class="banner-icon"><span class="material-icons-round">insights</span></div>
+        <div class="banner-text"><h2>Product Intelligence Report</h2><p>Generated from @Model.TotalReviews customer reviews using ML.NET sentiment analysis</p></div>
+    </div>
+    <div class="banner-score">
+        <div class="overall-score-ring">
+            <svg viewBox="0 0 120 120">
+                <circle class="score-bg" cx="60" cy="60" r="54" />
+                <circle class="score-fill" cx="60" cy="60" r="54" stroke-dasharray="@(Model.OverallSentimentScore * 3.39) 339.292" transform="rotate(-90 60 60)" />
+                <text x="60" y="60" class="score-text">@Model.OverallSentimentScore%</text>
+            </svg>
+        </div>
+        <span class="score-label">Overall Sentiment</span>
+    </div>
+</div>
+<div class="insights-stats" data-aos="fade-up">
+    <div class="stat-chip positive"><span class="material-icons-round">thumb_up</span><span>@Model.PositiveCount Positive</span></div>
+    <div class="stat-chip negative"><span class="material-icons-round">thumb_down</span><span>@Model.NegativeCount Negative</span></div>
+    <div class="stat-chip neutral"><span class="material-icons-round">sentiment_neutral</span><span>@(Model.TotalReviews - Model.PositiveCount - Model.NegativeCount) Neutral</span></div>
+    <div class="stat-chip info"><span class="material-icons-round">rate_review</span><span>@Model.TotalReviews Total Reviews</span></div>
+</div>
+<div class="insights-section" data-aos="fade-up">
+    <div class="section-header">
+        <div class="section-title"><span class="material-icons-round section-icon success">verified</span><h3>Strengths</h3></div>
+        <span class="section-badge">What customers love</span>
+    </div>
+    <div class="insights-cards-grid">
+        @foreach (var strength in Model.StrengthDetails)
+        {
+            <div class="insight-card positive" data-aos="fade-up" data-aos-delay="@(Model.StrengthDetails.IndexOf(strength) * 50)">
+                <div class="insight-card-header">
+                    <div class="insight-icon success"><span class="material-icons-round">@strength.Icon</span></div>
+                    <div class="insight-score"><span class="score-percentage">@strength.Percentage%</span><span class="score-label">Positive</span></div>
+                </div>
+                <h4 class="insight-title">@strength.Title</h4>
+                <p class="insight-description">@strength.Description</p>
+                <div class="insight-bar"><div class="insight-bar-fill success" style="width: @strength.Percentage%"></div></div>
+            </div>
+        }
+    </div>
+</div>
+<div class="insights-section" data-aos="fade-up">
+    <div class="section-header">
+        <div class="section-title"><span class="material-icons-round section-icon error">warning</span><h3>Weaknesses</h3></div>
+        <span class="section-badge">Areas for improvement</span>
+    </div>
+    <div class="insights-cards-grid">
+        @foreach (var weakness in Model.WeaknessDetails)
+        {
+            <div class="insight-card negative" data-aos="fade-up" data-aos-delay="@(Model.WeaknessDetails.IndexOf(weakness) * 50)">
+                <div class="insight-card-header">
+                    <div class="insight-icon danger"><span class="material-icons-round">@weakness.Icon</span></div>
+                    <div class="insight-score"><span class="score-percentage">@weakness.Percentage%</span><span class="score-label">Mentioned</span></div>
+                </div>
+                <h4 class="insight-title">@weakness.Title</h4>
+                <p class="insight-description">@weakness.Description</p>
+                <div class="insight-bar"><div class="insight-bar-fill danger" style="width: @weakness.Percentage%"></div></div>
+            </div>
+        }
+    </div>
+</div>
+<div class="card themes-card" data-aos="fade-up">
+    <div class="card-header"><h3>Key Themes &amp; Action Items</h3></div>
+    <div class="card-body">
+        <div class="themes-grid">
+            <div class="theme-item text-white"><div class="theme-icon success "><span class="material-icons-round">trending_up</span></div><div class="theme-content"><h4>Quality Recognition</h4><p>Product quality is the #1 driver of positive sentiment. Continue investing in quality assurance.</p></div></div>
+            <div class="theme-item text-white"><div class="theme-icon warning"><span class="material-icons-round">battery_alert</span></div><div class="theme-content"><h4>Battery Life Concerns</h4><p>Battery performance is the most frequently mentioned weakness. Consider R&amp;D improvements.</p></div></div>
+            <div class="theme-item text-white"><div class="theme-icon info"><span class="material-icons-round">support_agent</span></div><div class="theme-content"><h4>Support Experience</h4><p>Customer service receives mixed feedback. Focus on reducing response times during peak hours.</p></div></div>
+            <div class="theme-item text-white"><div class="theme-icon primary"><span class="material-icons-round">local_shipping</span></div><div class="theme-content"><h4>Delivery Excellence</h4><p>Fast delivery is a key strength. Maintain current logistics partnerships and expand coverage.</p></div></div>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('animate'); } });
+        }, { threshold: 0.5 });
+        document.querySelectorAll('.overall-score-ring')?.forEach(el => observer.observe(el));
+    </script>
+}

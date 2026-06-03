@@ -1,0 +1,93 @@
+@model BatchAnalysisViewModel
+@{
+    ViewData["Title"] = "Batch Analysis";
+    ViewData["Subtitle"] = "Process multiple feedback entries at once";
+}
+<div class="batch-layout">
+    <div class="card batch-input-card" data-aos="fade-up">
+        <div class="card-header">
+            <div class="card-header-icon"><span class="material-icons-round">batch_prediction</span></div>
+            <h3>Batch Input</h3>
+            <span class="card-badge">One review per line</span>
+        </div>
+        <div class="card-body">
+            <form method="post" action="@Url.Action("Analyze", "Batch")">
+                <div class="input-group-wrapper">
+                    <label class="input-label">Feedback Entries</label>
+                    <textarea id="batchText" name="BatchText" class="form-control batch-textarea"
+                              placeholder="Enter one feedback per line...&#10;&#10;I love this product&#10;Terrible experience with support&#10;Great value for money&#10;Broke after one week"
+                              rows="10">@Model.BatchText</textarea>
+                    <div class="input-actions">
+                        <span class="char-count"><span id="lineCount">0</span> lines</span>
+                        <button type="button" class="btn btn-clear" onclick="clearBatch()">
+                            <span class="material-icons-round">clear</span> Clear
+                        </button>
+                    </div>
+                </div>
+                <div class="batch-actions">
+                    <button type="submit" class="btn btn-primary btn-analyze-batch">
+                        <span class="material-icons-round">play_arrow</span> <span>Analyze All</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+    @if (Model.HasResults)
+    {
+        <div class="batch-results" data-aos="fade-up" data-aos-delay="100">
+            <div class="batch-summary-grid">
+                <div class="stat-card gradient-purple compact"><span class="stat-label">Total Processed</span><span class="stat-value">@Model.TotalProcessed</span></div>
+                <div class="stat-card gradient-green compact"><span class="stat-label">Positive</span><span class="stat-value">@Model.PositiveCount</span></div>
+                <div class="stat-card gradient-red compact"><span class="stat-label">Negative</span><span class="stat-value">@Model.NegativeCount</span></div>
+                <div class="stat-card gradient-blue compact"><span class="stat-label">Sentiment Score</span><span class="stat-value">@(Model.TotalProcessed > 0 ? Math.Round((double)Model.PositiveCount / Model.TotalProcessed * 100, 1) : 0)%</span></div>
+            </div>
+            <div class="card table-card">
+                <div class="card-header"><h3>Analysis Results</h3><span class="result-count">@Model.TotalProcessed entries</span></div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table batch-table">
+                            <thead><tr><th>#</th><th>Feedback</th><th>Sentiment</th><th>Confidence</th></tr></thead>
+                            <tbody>
+                                @foreach (var result in Model.Results)
+                                {
+                                    <tr>
+                                        <td class="row-index">@result.Index</td>
+                                        <td class="review-text">@result.Text</td>
+                                        <td><span class="sentiment-badge @result.SentimentColor"><span class="material-icons-round">@(result.Sentiment == "Positive" ? "thumb_up" : "thumb_down")</span>@result.Sentiment</span></td>
+                                        <td><div class="confidence-bar"><div class="confidence-fill @result.SentimentColor" style="width: @result.Confidence%"></div></div><small>@result.Confidence%</small></td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="batch-export">
+                <button class="btn btn-outline" onclick="exportBatch()">
+                    <span class="material-icons-round">download</span> Export CSV
+                </button>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="empty-state" data-aos="fade-up" data-aos-delay="100">
+            <div class="empty-state-icon"><span class="material-icons-round">batch_prediction</span></div>
+            <h3>Ready for Batch Processing</h3>
+            <p>Enter multiple feedback entries above and click <strong>Analyze All</strong> to process them in one go.</p>
+            <div class="empty-state-features">
+                <div class="feature-item"><span class="material-icons-round">bolt</span><span>Bulk Processing</span></div>
+                <div class="feature-item"><span class="material-icons-round">assessment</span><span>Instant Results</span></div>
+                <div class="feature-item"><span class="material-icons-round">download</span><span>CSV Export</span></div>
+            </div>
+        </div>
+    }
+</div>
+@section Scripts {
+    <script>
+        document.getElementById('batchText')?.addEventListener('input', function() {
+            var lines = this.value.split('\n').filter(l => l.trim().length > 0).length;
+            document.getElementById('lineCount').textContent = lines;
+        });
+    </script>
+}

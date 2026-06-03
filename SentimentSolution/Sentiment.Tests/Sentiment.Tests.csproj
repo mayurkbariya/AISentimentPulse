@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Sentiment.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sentiment.Domain\Sentiment.Domain.csproj" />
+    <ProjectReference Include="..\Sentiment.Application\Sentiment.Application.csproj" />
+    <ProjectReference Include="..\Sentiment.Infrastructure\Sentiment.Infrastructure.csproj" />
+    <ProjectReference Include="..\Sentiment.Web\Sentiment.Web.csproj" />
+  </ItemGroup>
+
+</Project>
